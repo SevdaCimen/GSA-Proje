@@ -1,6 +1,6 @@
 import { company } from '../data/content';
 
-const LOGO_SRC = '/images/logo.png';
+const LOGO_SRC = `${import.meta.env.BASE_URL}images/logo.png`;
 
 export default function Logo({ variant = 'default', className = '' }) {
   return (
